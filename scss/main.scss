@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+}
+
+html, body {
+    min-height: 100vh;
+    font-size: 17px;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #edf6f7;
+    background: linear-gradient(45deg, #7d8e94, #0c3446);
+}
+
+.header {
+        background: linear-gradient(#298387, #292b2f);
+    padding: 9px 0; 
+}
+.container {
+    max-width: 1120px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
